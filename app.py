@@ -3,9 +3,9 @@ from flask import Flask, request, jsonify
 app = Flask(__name__)
 
 FULL_NAME = "ria_aggrawal"   # your full name in lowercase with underscore
-DOB = "01012001"             # replace with your dob ddmmyyyy
-EMAIL = "ria@example.com"    # replace with your email
-ROLL_NUMBER = "21BCE1234"    # replace with your roll number
+DOB = "06042004"             # replace with your dob ddmmyyyy
+EMAIL = "ria.aggarwal2022@vitstudent.ac.in"    # replace with your email
+ROLL_NUMBER = "22BCT0354"    # replace with your roll number
 
 @app.route("/bfhl", methods=["POST"])
 def bfhl():
